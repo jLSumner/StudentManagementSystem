@@ -1,0 +1,147 @@
+:root {
+    --sms-primary:   #0d6efd;
+    --sms-surface:   #f8f9fa;
+    --sms-border:    #dee2e6;
+    --sms-radius:    .5rem;
+    --sms-shadow:    0 .125rem .5rem rgba(0,0,0,.07);
+}
+
+body {
+    background: var(--sms-surface);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    font-size: .9rem;
+}
+
+main.container-fluid {
+    max-width: 1600px;
+}
+
+.kpi-card .card-body {
+    padding: 1rem 1.2rem;
+}
+
+.kpi-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    margin-bottom: .6rem;
+}
+
+.kpi-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #212529;
+}
+
+.kpi-label {
+    font-size: .75rem;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    color: #6c757d;
+    margin-top: .15rem;
+}
+
+.card {
+    border-radius: var(--sms-radius) !important;
+}
+
+.card-header {
+    font-size: .875rem;
+    padding: .65rem 1rem;
+    border-bottom: 1px solid var(--sms-border);
+}
+
+.table-sm td,
+.table-sm th {
+    padding: .4rem .6rem;
+    vertical-align: middle;
+}
+
+/* Bootstrap's table striping sets a background-color on cells, which
+   overrides our cell-present / cell-absent colour classes. This clears it. */
+.table > :not(caption) > * > * {
+    background-color: transparent;
+}
+
+.badge {
+    font-weight: 500;
+    letter-spacing: .02em;
+}
+
+.attendance-grid td,
+.attendance-grid th {
+    padding: .3rem .4rem;
+    font-size: .8rem;
+    white-space: nowrap;
+}
+
+/* The sticky first column needs a solid background so scrolled content
+   doesn't bleed through behind it. */
+.sticky-col {
+    position: sticky;
+    left: 0;
+    background: white;
+    z-index: 2;
+    border-right: 2px solid var(--sms-border) !important;
+}
+
+.cell-present  { background-color: rgba(25,  135, 84, .08); }
+.cell-absent   { background-color: rgba(220, 53,  69, .08); }
+.cell-late     { background-color: rgba(255, 193,  7, .08); }
+.cell-excused  { background-color: rgba(13,  202, 240, .08); }
+
+.avatar-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.4rem;
+    flex-shrink: 0;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    font-size: .875rem;
+    padding: .5rem .75rem;
+    border-radius: .25rem;
+    transition: background .15s;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+    background: rgba(255,255,255,.12);
+}
+
+.progress {
+    border-radius: 10px;
+}
+
+.nav-tabs .nav-link {
+    color: #6c757d;
+    font-size: .875rem;
+}
+
+.nav-tabs .nav-link.active {
+    font-weight: 600;
+}
+
+.footer {
+    font-size: .8rem;
+}
+
+@media (max-width: 768px) {
+    .kpi-value { font-size: 1.4rem; }
+    main.container-fluid { padding: 1rem !important; }
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #adb5bd; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #6c757d; }
